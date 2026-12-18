@@ -1,5 +1,7 @@
 # Bonin Code Harness (BCH)
 
+[![Featured on AI Agents Directory](https://aiagentsdirectory.com/featured-badge.svg)](https://aiagentsdirectory.com)
+
 > 状态：**v0.2.0，已公开于 GitHub（bonincodex/bonincode-harness），MIT 许可证**。文档中标注「参考实现」的能力以 `reference/` 下的实际代码与测试为准，未标注实现状态的条目一律视为设计规格，不得对外宣称已实现。
 
 一套面向 Bonin Code 的 harness 系统，用于端到端（E2E）交付大型软件与 AI agent 项目。它把两套既有资产——技能包（bonincode-skills，60 个技能）与循环工程包（Bonin Loop Engineering，简称 BLE）——的可用设计合并、重写为一个有治理的系统，而不是把两包拼在一起。
