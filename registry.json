@@ -1,0 +1,531 @@
+{
+  "name": "bonin-code-harness",
+  "version": "0.2.0",
+  "status": "internal-unpublished",
+  "description": "Single source of truth for all BCH skills, agents, patterns, and templates. Generate or validate every list from this file; do not maintain mirror copies.",
+  "rigorLevels": [
+    "L0",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "approvalLevels": [
+    "A0",
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "skills": [
+    {
+      "name": "accessibility",
+      "path": "skills/accessibility/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L2",
+      "approval": "A1",
+      "description": "Use when building or reviewing user-facing UI that must meet WCAG 2.2 AA: keyboard, focus, contrast, semantics, and assistive-tech behavior.",
+      "triggers": [
+        "building/reviewing UI",
+        "WCAG compliance needed",
+        "keyboard/focus issues"
+      ]
+    },
+    {
+      "name": "ai-self-verification",
+      "path": "skills/ai-self-verification/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A0",
+      "description": "Use when an AI agent (including yourself) produced code, numbers, or conclusions that will be relied on, especially with weak or unverified models.",
+      "triggers": [
+        "agent output will be relied on",
+        "numbers in a report",
+        "weak model produced artifacts"
+      ]
+    },
+    {
+      "name": "architecture-design",
+      "path": "skills/architecture-design/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1",
+      "description": "Use when making or reviewing structural decisions: module boundaries, data model, interfaces, invariants, or technology choices.",
+      "triggers": [
+        "structural decision needed",
+        "module/interface boundaries",
+        "technology selection"
+      ]
+    },
+    {
+      "name": "code-review",
+      "path": "skills/code-review/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A0",
+      "description": "Use when reviewing a diff or pull request for correctness, security, design, tests, and maintainability before merge or release.",
+      "triggers": [
+        "reviewing a diff/PR",
+        "pre-merge check",
+        "receiving review feedback"
+      ]
+    },
+    {
+      "name": "context-engineering",
+      "path": "skills/context-engineering/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L0-L3",
+      "approval": "A0",
+      "description": "Use when assembling context for an agent task: what to include, how to isolate untrusted content, and how to persist state across sessions.",
+      "triggers": [
+        "preparing agent task context",
+        "external content entering prompt",
+        "cross-session state"
+      ]
+    },
+    {
+      "name": "data-migration-safety",
+      "path": "skills/data-migration-safety/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L2-L3",
+      "approval": "A2",
+      "description": "Use when changing schemas or migrating data in any environment where rollback, locking, or data loss is a concern.",
+      "triggers": [
+        "schema change",
+        "data migration/backfill",
+        "destructive DDL"
+      ]
+    },
+    {
+      "name": "ddce",
+      "path": "skills/ddce/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L2-L3",
+      "approval": "A0",
+      "description": "Use when a decision is high-risk, irreversible, or contested and needs structured multi-layer reasoning before acting; scale depth by rigor.",
+      "triggers": [
+        "high-risk or irreversible decision",
+        "contested options",
+        "architecture/security trade-off"
+      ]
+    },
+    {
+      "name": "idea-refine",
+      "path": "skills/idea-refine/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L0-L2",
+      "approval": "A0",
+      "description": "Use when an idea or request is vague and needs divergent exploration then convergence into a testable direction before spec work.",
+      "triggers": [
+        "vague idea or request",
+        "multiple possible directions",
+        "before writing a PRD"
+      ]
+    },
+    {
+      "name": "incremental-implementation",
+      "path": "skills/incremental-implementation/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1",
+      "description": "Use when implementing a feature or fix in small verifiable slices with tests first, instead of one large unreviewable change.",
+      "triggers": [
+        "implementing a feature/fix",
+        "large change needs slicing",
+        "TDD workflow"
+      ]
+    },
+    {
+      "name": "loop-engineering",
+      "path": "skills/loop-engineering/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A2",
+      "description": "Use when setting up or running an automated agent loop: red-first entry, maker-checker separation, budgets, stall handling, and kill switch.",
+      "triggers": [
+        "automated loop setup",
+        "recurring agent task",
+        "loop budget/stall issues"
+      ]
+    },
+    {
+      "name": "parallel-agents",
+      "path": "skills/parallel-agents/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A2",
+      "description": "Use when fanning work out to multiple agents in parallel and need budget governance, isolation, and diminishing-returns stopping rules.",
+      "triggers": [
+        "parallel fan-out planned",
+        "multi-persona review",
+        "cost of parallelism unclear"
+      ]
+    },
+    {
+      "name": "qa-gate",
+      "path": "skills/qa-gate/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A0",
+      "description": "Use when deciding whether a change may proceed to review or release, or when defining quantitative quality thresholds for a project.",
+      "triggers": [
+        "pre-review quality decision",
+        "defining coverage/mutation thresholds",
+        "flaky tests blocking"
+      ]
+    },
+    {
+      "name": "security-hardening",
+      "path": "skills/security-hardening/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L2-L3",
+      "approval": "A1",
+      "description": "Use when a change touches auth, input handling, secrets, permissions, or any security-sensitive surface, or when auditing for blind spots.",
+      "triggers": [
+        "auth/session/permission changes",
+        "user input handling",
+        "secrets or credentials involved",
+        "security audit"
+      ]
+    },
+    {
+      "name": "shipping-and-launch",
+      "path": "skills/shipping-and-launch/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L2-L3",
+      "approval": "A2",
+      "description": "Use when preparing a release or launch: GO/NO-GO decision, human approval, rollback plan, and post-release verification.",
+      "triggers": [
+        "preparing a release/launch",
+        "GO/NO-GO decision",
+        "post-release verification"
+      ]
+    },
+    {
+      "name": "skill-telemetry",
+      "path": "skills/skill-telemetry/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L2",
+      "approval": "A1",
+      "description": "Use when measuring whether skills prevent or miss failures, under a strict privacy field whitelist.",
+      "triggers": [
+        "measuring skill effectiveness",
+        "prevented/missed analysis",
+        "telemetry design review"
+      ]
+    },
+    {
+      "name": "source-driven-development",
+      "path": "skills/source-driven-development/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L0-L3",
+      "approval": "A0",
+      "description": "Use when implementing against an external API, library, or spec whose details must come from authoritative docs rather than model memory.",
+      "triggers": [
+        "using unfamiliar API/library",
+        "version-sensitive behavior",
+        "citing external facts"
+      ]
+    },
+    {
+      "name": "spec-and-registry",
+      "path": "skills/spec-and-registry/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1",
+      "description": "Use when turning user intent into a spec and a persistent requirement registry that survives across sessions and agents.",
+      "triggers": [
+        "new feature/project intake",
+        "requirements drifting between sessions",
+        "spec needed before implementation"
+      ]
+    },
+    {
+      "name": "supply-chain-security",
+      "path": "skills/supply-chain-security/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A2",
+      "description": "Use when adding or updating dependencies, build tooling, install scripts, or anything that pulls third-party code into the project.",
+      "triggers": [
+        "adding/updating a dependency",
+        "install scripts or CI changes",
+        "third-party code entering repo"
+      ]
+    },
+    {
+      "name": "using-skills",
+      "path": "skills/using-skills/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L0-L3",
+      "approval": "A0",
+      "description": "Use when starting a task and deciding which BCH skill applies, or when multiple skills seem to conflict.",
+      "triggers": [
+        "starting a task, choosing a skill",
+        "skill conflict/precedence question"
+      ]
+    },
+    {
+      "name": "verification",
+      "path": "skills/verification/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L0-L3",
+      "approval": "A0",
+      "description": "Use when about to claim work is done, fixed, passing, or complete, or when reviewing another agent's completion claim.",
+      "triggers": [
+        "claiming done/fixed/passing",
+        "reviewing a handoff",
+        "before reporting results"
+      ]
+    },
+    {
+      "name": "writing-skills",
+      "path": "skills/writing-skills/SKILL.md",
+      "version": "0.1.0",
+      "rigor": "L1-L2",
+      "approval": "A1",
+      "description": "Use when creating or revising a BCH skill so it has trigger-based description, evidence and approval points, and stays consistent with registry.json.",
+      "triggers": [
+        "creating a new skill",
+        "revising an existing skill",
+        "skill quality review"
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "name": "director",
+      "path": "agents/director.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1"
+    },
+    {
+      "name": "architect",
+      "path": "agents/architect.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1"
+    },
+    {
+      "name": "implementer",
+      "path": "agents/implementer.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1"
+    },
+    {
+      "name": "checker",
+      "path": "agents/checker.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A0"
+    },
+    {
+      "name": "judge",
+      "path": "agents/judge.md",
+      "version": "0.1.0",
+      "rigor": "L2-L3",
+      "approval": "A0"
+    },
+    {
+      "name": "security-reviewer",
+      "path": "agents/security-reviewer.md",
+      "version": "0.1.0",
+      "rigor": "L2-L3",
+      "approval": "A0"
+    },
+    {
+      "name": "release-manager",
+      "path": "agents/release-manager.md",
+      "version": "0.1.0",
+      "rigor": "L2-L3",
+      "approval": "A1"
+    },
+    {
+      "name": "librarian",
+      "path": "agents/librarian.md",
+      "version": "0.1.0",
+      "rigor": "L1-L2",
+      "approval": "A1"
+    }
+  ],
+  "patterns": [
+    {
+      "name": "feature-loop",
+      "path": "patterns/feature-loop.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A2",
+      "governance": {
+        "level": "L2",
+        "cadence": "on-demand",
+        "cost": "medium",
+        "denylistTouched": false,
+        "autoMerge": false,
+        "humanGate": true
+      }
+    },
+    {
+      "name": "bugfix-loop",
+      "path": "patterns/bugfix-loop.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1",
+      "governance": {
+        "level": "L2",
+        "cadence": "on-demand",
+        "cost": "low-medium",
+        "denylistTouched": false,
+        "autoMerge": false,
+        "humanGate": true
+      }
+    },
+    {
+      "name": "review-loop",
+      "path": "patterns/review-loop.md",
+      "version": "0.1.0",
+      "rigor": "L1-L2",
+      "approval": "A2",
+      "governance": {
+        "level": "L1",
+        "cadence": "on-demand",
+        "cost": "medium",
+        "denylistTouched": false,
+        "autoMerge": false,
+        "humanGate": true
+      }
+    },
+    {
+      "name": "research-loop",
+      "path": "patterns/research-loop.md",
+      "version": "0.1.0",
+      "rigor": "L0-L2",
+      "approval": "A0",
+      "governance": {
+        "level": "L1",
+        "cadence": "on-demand",
+        "cost": "low-medium",
+        "denylistTouched": false,
+        "autoMerge": false,
+        "humanGate": false
+      }
+    },
+    {
+      "name": "release-loop",
+      "path": "patterns/release-loop.md",
+      "version": "0.1.0",
+      "rigor": "L2-L3",
+      "approval": "A2",
+      "governance": {
+        "level": "L3",
+        "cadence": "on-demand",
+        "cost": "medium",
+        "denylistTouched": true,
+        "autoMerge": false,
+        "humanGate": true
+      }
+    },
+    {
+      "name": "rsi-loop",
+      "path": "patterns/rsi-loop.md",
+      "version": "0.1.0",
+      "rigor": "L1-L2",
+      "approval": "A2",
+      "governance": {
+        "level": "L2",
+        "cadence": "weekly",
+        "cost": "low",
+        "denylistTouched": true,
+        "autoMerge": false,
+        "humanGate": true
+      }
+    }
+  ],
+  "templates": [
+    {
+      "name": "PRD",
+      "path": "templates/PRD.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1"
+    },
+    {
+      "name": "ADR",
+      "path": "templates/ADR.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1"
+    },
+    {
+      "name": "ACCEPTANCE",
+      "path": "templates/ACCEPTANCE.md",
+      "version": "0.1.0",
+      "rigor": "L1-L3",
+      "approval": "A1"
+    },
+    {
+      "name": "HANDOFF",
+      "path": "templates/HANDOFF.md",
+      "version": "0.1.0",
+      "rigor": "L0-L3",
+      "approval": "A0"
+    },
+    {
+      "name": "STATE",
+      "path": "templates/STATE.md",
+      "version": "0.1.0",
+      "rigor": "L0-L3",
+      "approval": "A0"
+    },
+    {
+      "name": "LESSON",
+      "path": "templates/LESSON.md",
+      "version": "0.1.0",
+      "rigor": "L0-L3",
+      "approval": "A0"
+    },
+    {
+      "name": "RELEASE-CHECKLIST",
+      "path": "templates/RELEASE-CHECKLIST.md",
+      "version": "0.1.0",
+      "rigor": "L2-L3",
+      "approval": "A2"
+    }
+  ],
+  "adapters": {
+    "generator": "tools/generate_adapters.py",
+    "description": "IDE adapter layer generated from this registry; generated files are derived views, never hand-edited. Regenerate with: python3 tools/generate_adapters.py (verify with --check).",
+    "generatedTargets": [
+      ".claude/commands",
+      ".claude/agents",
+      ".gemini/commands",
+      ".cursor/rules",
+      "AGENTS.md",
+      ".claude-plugin/plugin.json"
+    ],
+    "mapping": {
+      "skills": [
+        ".claude/commands/<name>.md",
+        ".gemini/commands/<name>.toml",
+        ".cursor/rules/skill-<name>.mdc"
+      ],
+      "patterns": [
+        ".claude/commands/loop-<name>.md",
+        ".gemini/commands/loop-<name>.toml"
+      ],
+      "templates": [
+        ".claude/commands/template-<name-lower>.md",
+        ".gemini/commands/template-<name-lower>.toml"
+      ],
+      "agents": [
+        ".claude/agents/<name>.md"
+      ],
+      "root": [
+        ".claude/commands/bch.md",
+        ".gemini/commands/bch.toml",
+        ".cursor/rules/bch-overview.mdc",
+        "AGENTS.md",
+        ".claude-plugin/plugin.json"
+      ]
+    }
+  }
+}
