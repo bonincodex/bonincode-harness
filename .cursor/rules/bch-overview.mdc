@@ -8,7 +8,7 @@ alwaysApply: true
 
 # Bonin Code Harness (BCH) — 总览
 
-版本 0.2.0（internal-unpublished）。注册表规模：21 skills, 8 agents, 6 patterns, 7 templates。
+版本 0.2.0（public）。注册表规模：21 skills, 8 agents, 6 patterns, 7 templates。
 
 核心信条：完成宣称必须有机器证据，数字宣称必须绑定来源，不可逆动作必须有人工批准。
 

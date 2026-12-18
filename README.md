@@ -1,6 +1,6 @@
 # Bonin Code Harness (BCH)
 
-> 状态：**v0.1.0，未对外发布**。本仓库为内部构建产物；文档中标注「参考实现」的能力以 `reference/` 下的实际代码与测试为准，未标注实现状态的条目一律视为设计规格，不得对外宣称已实现。
+> 状态：**v0.2.0，已公开于 GitHub（bonincodex/bonincode-harness），MIT 许可证**。文档中标注「参考实现」的能力以 `reference/` 下的实际代码与测试为准，未标注实现状态的条目一律视为设计规格，不得对外宣称已实现。
 
 一套面向 Bonin Code 的 harness 系统，用于端到端（E2E）交付大型软件与 AI agent 项目。它把两套既有资产——技能包（bonincode-skills，60 个技能）与循环工程包（Bonin Loop Engineering，简称 BLE）——的可用设计合并、重写为一个有治理的系统，而不是把两包拼在一起。
 
@@ -19,7 +19,7 @@ BCH = 四层：
 
 ## English summary
 
-Bonin Code Harness (BCH) v0.1.0 is an internal, unpublished harness for end-to-end delivery of large software and AI-agent projects. It merges and rewrites two prior asset packs (a 60-skill playbook pack and a loop-engineering pack) into four layers: skills, a loop engine protocol with a zero-dependency reference implementation, governance (approval tiers A0–A3, evidence model, sandboxing, denylist, kill switch, rollback), and a gated RSI self-improvement loop. Rigor adapts to model capability × task risk (L0–L3); risk always overrides capability. A single `registry.json` is the source of truth for every skill, agent, pattern, and template. Nothing here is released; capabilities are only "implemented" where the reference implementation and its tests say so.
+Bonin Code Harness (BCH) v0.2.0 is a publicly released (MIT) harness for end-to-end delivery of large software and AI-agent projects. It merges and rewrites two prior asset packs (a 60-skill playbook pack and a loop-engineering pack) into four layers: skills, a loop engine protocol with a zero-dependency reference implementation, governance (approval tiers A0–A3, evidence model, sandboxing, denylist, kill switch, rollback), and a gated RSI self-improvement loop. Rigor adapts to model capability × task risk (L0–L3); risk always overrides capability. A single `registry.json` is the source of truth for every skill, agent, pattern, and template. Capabilities are only "implemented" where the reference implementation and its tests say so.
 
 ## 快速开始
 
@@ -88,6 +88,6 @@ bonin-code-harness/
 
 ## 状态声明
 
-- 版本 v0.1.0，内部构建，**未对外发布**，无公开仓库、无安装渠道。
+- 版本 v0.2.0，已公开于 GitHub 仓库 bonincodex/bonincode-harness，MIT 许可证；尚无包管理器安装渠道。
 - 文档规格 ≠ 已实现。实现状态只认 `reference/` 的代码与测试结果；技能与角色文件是 playbook，不是运行时强制。
 - 任何对外宣称（性能、覆盖率、安全性）必须走 [GOVERNANCE.md](GOVERNANCE.md) 的证据模型绑定来源后才能发出。

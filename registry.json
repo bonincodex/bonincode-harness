@@ -1,7 +1,7 @@
 {
   "name": "bonin-code-harness",
   "version": "0.2.0",
-  "status": "internal-unpublished",
+  "status": "public",
   "description": "Single source of truth for all BCH skills, agents, patterns, and templates. Generate or validate every list from this file; do not maintain mirror copies.",
   "rigorLevels": [
     "L0",
