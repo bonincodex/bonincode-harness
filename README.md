@@ -88,6 +88,24 @@ bonin-code-harness/
 
 所有 BCH 文本均为重新撰写；原包只作为审计与设计输入，不复制其脚本与原文。
 
+## 服务 / Services
+
+BCH 本体 MIT 开源、免费使用。如果你想把这套治理方式落到自己的团队或项目里，维护者 Bonin Code 提供三类工程服务：
+
+- **Harness 审计**：审查你现有的 AI 编码/agent 流程，指出缺失的证据门、人工批准点和数字宣称来源绑定，给出可执行的整改清单。
+- **落地陪跑**：把 BCH 的 skills、loop 协议和批准分级适配到你的仓库与 IDE（Claude / Gemini / Cursor / Codex），并用一个真实任务走完 E2E 验证。
+- **定制开发**：面向大型软件与 AI agent 项目的 harness 定制、系统集成与交付流程建设。
+
+合作方式：先做一次小范围审计确认问题与范围，再报价，不预设套餐价。联系：GitHub [@bonincodex](https://github.com/bonincodex) · Dev.to [@codebonin](https://dev.to/codebonin) · Hashnode [bonincode.hashnode.dev](https://bonincode.hashnode.dev/)
+
+Bonin Code Harness itself is MIT-licensed and free to use. If you want this governance approach applied to your own team or project, the maintainer offers three kinds of engineering services:
+
+- **Harness audit** — review your current AI coding / agent workflow for missing evidence gates, human approval points, and source-bound numeric claims, with an actionable remediation list.
+- **Adoption support** — adapt BCH skills, loop protocol, and approval tiers to your repository and IDE (Claude / Gemini / Cursor / Codex), validated end-to-end on a real task.
+- **Custom development** — harness customization, system integration, and delivery-process building for large software and AI-agent projects.
+
+Engagements start with a small scoped audit before any quote; there are no preset packages. Contact: GitHub [@bonincodex](https://github.com/bonincodex) · Dev.to [@codebonin](https://dev.to/codebonin) · Hashnode [bonincode.hashnode.dev](https://bonincode.hashnode.dev/)
+
 ## 状态声明
 
 - 版本 v0.2.0，已公开于 GitHub 仓库 bonincodex/bonincode-harness，MIT 许可证；尚无包管理器安装渠道。
