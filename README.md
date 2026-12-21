@@ -2,6 +2,36 @@
 
 [![Featured on AI Agents Directory](https://aiagentsdirectory.com/featured-badge.svg)](https://aiagentsdirectory.com)
 
+**A governance harness for AI coding agents: completion claims need machine
+evidence, numeric claims need bound sources, and irreversible actions need
+human approval.** One `registry.json` generates the Claude / Gemini / Cursor /
+Codex adapters; rigor adapts L0–L3 and approval tiers run A0–A3.
+
+## Try it in a minute
+
+Zero dependencies, Python 3.9+, no network, no API keys:
+
+```bash
+git clone https://github.com/bonincodex/bonincode-harness
+cd bonincode-harness
+python3 reference/demo.py   # red-first loop, kill switch, budget and gate-tamper interception
+python3 -m unittest discover -s reference/tests  # 49 tests
+python3 -m unittest discover -s tools/tests      # 14 adapter tests
+```
+
+Honest limits: the reference implementation is a skeleton, not a production
+engine — no real sandbox, token/cost figures in the demo are simulated and
+labelled as such, and the demo gate approval is a labelled proxy
+(`proxy=True`), never a substitute for a human approving an A2 action.
+Skills and agent files are playbooks, not runtime enforcement.
+
+## 一分钟试跑
+
+零依赖、Python 3.9+、不联网、不用 API key：克隆仓库后运行
+`python3 reference/demo.py` 即可看到 red-first 循环与 kill switch / 预算 /
+gate 篡改三种拦截；两套测试共 63 个。参考实现是骨架而非生产引擎，
+demo 中的计量是标注过的模拟值，门批准是标注过的 proxy，不替代真人批准。
+
 > 状态：**v0.2.0，已公开于 GitHub（bonincodex/bonincode-harness），MIT 许可证**。文档中标注「参考实现」的能力以 `reference/` 下的实际代码与测试为准，未标注实现状态的条目一律视为设计规格，不得对外宣称已实现。
 
 一套面向 Bonin Code 的 harness 系统，用于端到端（E2E）交付大型软件与 AI agent 项目。它把两套既有资产——技能包（bonincode-skills，60 个技能）与循环工程包（Bonin Loop Engineering，简称 BLE）——的可用设计合并、重写为一个有治理的系统，而不是把两包拼在一起。
